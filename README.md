@@ -62,13 +62,18 @@ smart-study-planner/
 ## Screenshots
 
 ### Home Page
-(Add screenshot here)
+<img width="1917" height="872" alt="image" src="https://github.com/user-attachments/assets/167e8089-272a-4f19-880b-0cdbdebaf186" />
+
 
 ### Study Planner Dashboard
-(Add screenshot here)
+<img width="1912" height="862" alt="image" src="https://github.com/user-attachments/assets/a286865d-0194-4818-a96a-d581d22a8496" />
+
 
 ### Generated Study Schedule
-(Add screenshot here)
+<img width="1918" height="867" alt="image" src="https://github.com/user-attachments/assets/eb0dc112-8ff7-4411-8946-851d05e59e62" />
+<img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/2e589da5-a146-434d-9d35-1befbb50720f" />
+
+
 
 ## Installation
 
